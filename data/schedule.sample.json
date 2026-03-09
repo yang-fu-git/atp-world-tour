@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "source": "sample",
+    "generatedAt": "2026-03-09T09:00:00Z",
+    "total": 6,
+    "tours": {
+      "ATP": 4,
+      "WTA": 2
+    }
+  },
+  "tournaments": [
+    {
+      "id": "atp-rotterdam-2026",
+      "tour": "ATP",
+      "name": "ABN AMRO Open",
+      "city": "Rotterdam",
+      "country": "Netherlands",
+      "locationQuery": "Rotterdam, Netherlands",
+      "startDate": "2026-02-02",
+      "endDate": "2026-02-08",
+      "status": "completed",
+      "category": "ATP 500",
+      "surface": "Hard Indoor",
+      "overviewUrl": "https://www.atptour.com/en/tournaments/rotterdam/407/overview",
+      "lat": 51.9244,
+      "lng": 4.4777
+    },
+    {
+      "id": "atp-indian-wells-2026",
+      "tour": "ATP",
+      "name": "BNP Paribas Open",
+      "city": "Indian Wells",
+      "country": "United States",
+      "locationQuery": "Indian Wells, United States",
+      "startDate": "2026-03-04",
+      "endDate": "2026-03-15",
+      "status": "current",
+      "category": "ATP Masters 1000",
+      "surface": "Hard Outdoor",
+      "overviewUrl": "https://www.atptour.com/en/tournaments/indian-wells/404/overview",
+      "lat": 33.7176,
+      "lng": -116.3401
+    },
+    {
+      "id": "atp-miami-2026",
+      "tour": "ATP",
+      "name": "Miami Open presented by Itau",
+      "city": "Miami",
+      "country": "United States",
+      "locationQuery": "Miami, United States",
+      "startDate": "2026-03-18",
+      "endDate": "2026-03-29",
+      "status": "upcoming",
+      "category": "ATP Masters 1000",
+      "surface": "Hard Outdoor",
+      "overviewUrl": "https://www.atptour.com/en/tournaments/miami/403/overview",
+      "lat": 25.7617,
+      "lng": -80.1918
+    },
+    {
+      "id": "atp-monte-carlo-2026",
+      "tour": "ATP",
+      "name": "Rolex Monte-Carlo Masters",
+      "city": "Monte-Carlo",
+      "country": "Monaco",
+      "locationQuery": "Monte-Carlo, Monaco",
+      "startDate": "2026-04-05",
+      "endDate": "2026-04-12",
+      "status": "upcoming",
+      "category": "ATP Masters 1000",
+      "surface": "Clay Outdoor",
+      "overviewUrl": "https://www.atptour.com/en/tournaments/monte-carlo/410/overview",
+      "lat": 43.7384,
+      "lng": 7.4246
+    },
+    {
+      "id": "wta-miami-2026",
+      "tour": "WTA",
+      "name": "Miami Open presented by Itau",
+      "city": "Miami",
+      "country": "United States",
+      "locationQuery": "Hard Rock Stadium, Miami Gardens, Florida, United States",
+      "startDate": "2026-03-17",
+      "endDate": "2026-03-29",
+      "status": "upcoming",
+      "category": "WTA 1000",
+      "surface": "Hard Outdoor",
+      "overviewUrl": "https://www.espn.com/tennis/schedule/_/type/wta",
+      "venueName": "Hard Rock Stadium",
+      "lat": 25.958056,
+      "lng": -80.238889
+    },
+    {
+      "id": "wta-charleston-2026",
+      "tour": "WTA",
+      "name": "Credit One Charleston Open",
+      "city": "Charleston",
+      "country": "United States",
+      "locationQuery": "Charleston, United States",
+      "startDate": "2026-03-30",
+      "endDate": "2026-04-05",
+      "status": "upcoming",
+      "category": "WTA 500",
+      "surface": "Clay Outdoor",
+      "overviewUrl": "https://www.espn.com/tennis/schedule/_/type/wta",
+      "lat": 32.7764749,
+      "lng": -79.9310512
+    }
+  ]
+}

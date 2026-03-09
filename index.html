@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ATP WTA World Tour Map</title>
+    <meta
+      name="description"
+      content="用交互式世界地图查看 ATP 与 WTA 赛程，区分已完成、当前进行中和未来赛事。"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Space+Grotesk:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+      crossorigin=""
+    />
+    <link rel="stylesheet" href="./assets/styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <div class="hero__copy">
+          <p class="eyebrow">ATP + WTA Tour Calendar</p>
+          <h1>用一张地图追踪整年 ATP / WTA 赛程</h1>
+          <p class="hero__lede">
+            首页展示 ATP 与 WTA 赛事地点，并按状态区分为已完成、当前进行中和未来赛事。地图支持缩放，当前数据来自 ESPN 年度赛程页。
+          </p>
+        </div>
+      </header>
+
+      <main class="layout">
+        <section class="map-panel">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">Interactive Map</p>
+              <h2>赛事地点分布</h2>
+            </div>
+            <div class="stat-strip" id="stat-strip" aria-live="polite"></div>
+          </div>
+          <div class="map-toolbar">
+            <div class="tour-filter" id="tour-filter" aria-label="巡回赛筛选"></div>
+            <div class="mini-legend" aria-label="地图图例">
+              <span class="mini-legend__item"><span class="mini-legend__shape mini-legend__shape--atp"></span>ATP</span>
+              <span class="mini-legend__item"><span class="mini-legend__shape mini-legend__shape--wta"></span>WTA</span>
+              <span class="mini-legend__item"><span class="mini-legend__swatch mini-legend__swatch--completed"></span>已完成</span>
+              <span class="mini-legend__item"><span class="mini-legend__swatch mini-legend__swatch--current"></span>当前</span>
+              <span class="mini-legend__item"><span class="mini-legend__swatch mini-legend__swatch--upcoming"></span>未来</span>
+            </div>
+          </div>
+          <div id="map" aria-label="ATP 与 WTA 赛事地图"></div>
+          <section class="timeline-panel" aria-label="月份时间范围筛选">
+            <div class="timeline-panel__head">
+              <div>
+                <p class="eyebrow">Timeline</p>
+                <h3 class="timeline-panel__title">按月份筛选并聚焦赛程</h3>
+              </div>
+              <p class="timeline-panel__range" id="timeline-range-label">全年赛事</p>
+            </div>
+
+            <div class="timeline-slider" id="timeline-slider">
+              <div class="timeline-slider__track"></div>
+              <div class="timeline-slider__range" id="timeline-slider-range"></div>
+              <input
+                class="timeline-slider__input timeline-slider__input--start"
+                id="month-start"
+                type="range"
+                min="0"
+                max="11"
+                step="1"
+                value="0"
+                aria-label="开始月份"
+              />
+              <input
+                class="timeline-slider__input timeline-slider__input--end"
+                id="month-end"
+                type="range"
+                min="0"
+                max="11"
+                step="1"
+                value="11"
+                aria-label="结束月份"
+              />
+            </div>
+
+            <div class="timeline-months" id="timeline-months" aria-label="月份快捷按钮"></div>
+          </section>
+        </section>
+
+        <aside class="sidebar">
+          <div class="section-head section-head--tight">
+            <div>
+              <p class="eyebrow">Schedule</p>
+              <h2>赛事列表</h2>
+            </div>
+            <p class="sidebar__hint">点击卡片可定位到地图标记。</p>
+          </div>
+          <div class="event-list" id="event-list" aria-live="polite"></div>
+        </aside>
+      </main>
+    </div>
+
+    <script
+      src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+      integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+      crossorigin=""
+    ></script>
+    <script src="./assets/app.js" defer></script>
+  </body>
+</html>

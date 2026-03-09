@@ -1,0 +1,418 @@
+{
+  "Indian Wells, United States": {
+    "lat": 33.7217965,
+    "lng": -116.338303
+  },
+  "Miami, United States": {
+    "lat": 25.7741566,
+    "lng": -80.1935973
+  },
+  "Marrakech, Morocco": {
+    "lat": 31.6258257,
+    "lng": -7.9891608
+  },
+  "Houston, United States": {
+    "lat": 29.7589382,
+    "lng": -95.3676974
+  },
+  "Bucharest, Romania": {
+    "lat": 44.4361414,
+    "lng": 26.102684
+  },
+  "Monte-Carlo, Monaco": {
+    "lat": 43.7402961,
+    "lng": 7.426559
+  },
+  "Munich, Germany": {
+    "lat": 48.1371079,
+    "lng": 11.5753822
+  },
+  "Barcelona, Spain": {
+    "lat": 41.3825802,
+    "lng": 2.177073
+  },
+  "Madrid, Spain": {
+    "lat": 40.416782,
+    "lng": -3.703507
+  },
+  "Rome, Italy": {
+    "lat": 41.8933203,
+    "lng": 12.4829321
+  },
+  "Geneva, Switzerland": {
+    "lat": 46.2017559,
+    "lng": 6.1466014
+  },
+  "Hamburg, Germany": {
+    "lat": 53.550341,
+    "lng": 10.000654
+  },
+  "Stuttgart, Germany": {
+    "lat": 48.7784485,
+    "lng": 9.1800132
+  },
+  "'s-Hertogenbosch, Netherlands": {
+    "lat": 51.6889387,
+    "lng": 5.303116
+  },
+  "Halle, Germany": {
+    "lat": 51.4824354,
+    "lng": 11.9712985
+  },
+  "London, Great Britain": {
+    "lat": 51.5237826,
+    "lng": -0.139949
+  },
+  "Mallorca, Spain": {
+    "lat": 39.613432,
+    "lng": 2.8829185
+  },
+  "Gstaad, Switzerland": {
+    "lat": 46.4721619,
+    "lng": 7.288748
+  },
+  "Umag, Croatia": {
+    "lat": 45.4323587,
+    "lng": 13.5224098
+  },
+  "Båstad, Sweden": {
+    "lat": 56.4268963,
+    "lng": 12.8608789
+  },
+  "Kitzbühel, Austria": {
+    "lat": 47.4463585,
+    "lng": 12.3911473
+  },
+  "Estoril, Portugal": {
+    "lat": 38.7095707,
+    "lng": -9.3901368
+  },
+  "Los Cabos, Mexico": {
+    "lat": 21.166121,
+    "lng": -100.936442
+  },
+  "Washington, United States": {
+    "lat": 38.8950368,
+    "lng": -77.0365427
+  },
+  "Montreal, Canada": {
+    "lat": 45.5031824,
+    "lng": -73.5698065
+  },
+  "Cincinnati, United States": {
+    "lat": 39.1014537,
+    "lng": -84.5124602
+  },
+  "Winston-Salem, United States": {
+    "lat": 36.0998131,
+    "lng": -80.2440518
+  },
+  "Chengdu Open": {
+    "lat": 30.7290002,
+    "lng": 104.0755014
+  },
+  "Hangzhou, China PR": {
+    "lat": 30.3199849,
+    "lng": 120.3581749
+  },
+  "Tokyo, Japan": {
+    "lat": 35.6768601,
+    "lng": 139.7638947
+  },
+  "Beijing, China PR": {
+    "lat": 14.9147209,
+    "lng": -23.5157764
+  },
+  "Shanghai, China PR": {
+    "lat": 31.1931965,
+    "lng": 121.5788528
+  },
+  "Brussels, Belgium": {
+    "lat": 50.8467372,
+    "lng": 4.352493
+  },
+  "Lyon, France": {
+    "lat": 45.7578137,
+    "lng": 4.8320114
+  },
+  "Almaty, Kazakhstan": {
+    "lat": 43.2363924,
+    "lng": 76.9457275
+  },
+  "Vienna, Austria": {
+    "lat": 48.2083537,
+    "lng": 16.3725042
+  },
+  "Basel, Switzerland": {
+    "lat": 47.5581077,
+    "lng": 7.5878261
+  },
+  "Paris, France": {
+    "lat": 48.8588897,
+    "lng": 2.320041
+  },
+  "Stockholm, Sweden": {
+    "lat": 59.3251172,
+    "lng": 18.0710935
+  },
+  "Jeddah, Saudi Arabia": {
+    "lat": 21.5504432,
+    "lng": 39.1742363
+  },
+  "Brisbane, Australia": {
+    "lat": -27.365991,
+    "lng": 152.948963
+  },
+  "Auckland, New Zealand": {
+    "lat": -36.852095,
+    "lng": 174.7631803
+  },
+  "Hong Kong, Hong Kong, China": {
+    "lat": 22.2792968,
+    "lng": 114.1628907
+  },
+  "Adelaide, Australia": {
+    "lat": -34.9281805,
+    "lng": 138.5999312
+  },
+  "Melbourne, Australia": {
+    "lat": -37.8142454,
+    "lng": 144.9631732
+  },
+  "Montpellier, France": {
+    "lat": 43.6112422,
+    "lng": 3.8767337
+  },
+  "Rotterdam, Netherlands": {
+    "lat": 51.9244424,
+    "lng": 4.47775
+  },
+  "Buenos Aires, Argentina": {
+    "lat": -34.6095579,
+    "lng": -58.3887904
+  },
+  "Dallas, United States": {
+    "lat": 32.7762719,
+    "lng": -96.7968559
+  },
+  "Dubai, United Arab Emirates": {
+    "lat": 25.0742823,
+    "lng": 55.1885387
+  },
+  "Doha, Qatar": {
+    "lat": 25.3108807,
+    "lng": 51.5081812
+  },
+  "Delray Beach, United States": {
+    "lat": 26.4614625,
+    "lng": -80.0728201
+  },
+  "Rio de Janeiro, Brazil": {
+    "lat": -22.9110137,
+    "lng": -43.2093727
+  },
+  "Santiago, Chile": {
+    "lat": -33.4376995,
+    "lng": -70.6510671
+  },
+  "Acapulco, Mexico": {
+    "lat": 16.8680495,
+    "lng": -99.8940182
+  },
+  "Antalya, Türkiye": {
+    "lat": 36.8865728,
+    "lng": 30.7030242
+  },
+  "Austin, United States": {
+    "lat": 30.2711286,
+    "lng": -97.7436995
+  },
+  "Puerto Vallarta, Mexico": {
+    "lat": 20.6407176,
+    "lng": -105.220306
+  },
+  "Dubrovnik, Croatia": {
+    "lat": 42.6491029,
+    "lng": 18.0939501
+  },
+  "Charleston, United States": {
+    "lat": 32.7884363,
+    "lng": -79.9399309
+  },
+  "Bogotá, Colombia": {
+    "lat": 4.6533817,
+    "lng": -74.0836331
+  },
+  "Linz, Austria": {
+    "lat": 48.3059078,
+    "lng": 14.286198
+  },
+  "Rouen, France": {
+    "lat": 49.4404591,
+    "lng": 1.0939658
+  },
+  "Oeiras, Portugal": {
+    "lat": 38.6925777,
+    "lng": -9.3123076
+  },
+  "Saint Malo, France": {
+    "lat": 48.649518,
+    "lng": -2.0260409
+  },
+  "La Bisbal d'Empordà, Spain": {
+    "lat": 41.9598687,
+    "lng": 3.039616
+  },
+  "Istanbul, Türkiye": {
+    "lat": 41.006381,
+    "lng": 28.9758715
+  },
+  "Parma, Italy": {
+    "lat": 44.6952006,
+    "lng": 10.0979869
+  },
+  "Strasbourg, France": {
+    "lat": 48.584614,
+    "lng": 7.7507127
+  },
+  "Rabat, Morocco": {
+    "lat": 34.0218454,
+    "lng": -6.8408929
+  },
+  "Foggia, Italy": {
+    "lat": 41.5028106,
+    "lng": 15.4528939
+  },
+  "Makarska, Croatia": {
+    "lat": 43.2939756,
+    "lng": 17.020242
+  },
+  "Berlin, Germany": {
+    "lat": 52.5173885,
+    "lng": 13.3951309
+  },
+  "Nottingham, Great Britain": {
+    "lat": 52.9250588,
+    "lng": -1.4539571
+  },
+  "Bad Homburg, Germany": {
+    "lat": 50.2283803,
+    "lng": 8.6130128
+  },
+  "Iasi, Romania": {
+    "lat": 47.1615598,
+    "lng": 27.5837814
+  },
+  "Prague, Czechia": {
+    "lat": 50.0850112,
+    "lng": 14.4265172
+  },
+  "Cleveland, United States": {
+    "lat": 41.4996574,
+    "lng": -81.6936772
+  },
+  "Monterrey, Mexico": {
+    "lat": 25.6802019,
+    "lng": -100.315258
+  },
+  "Guadalajara, Mexico": {
+    "lat": 20.6720375,
+    "lng": -103.338396
+  },
+  "São Paulo, Brazil": {
+    "lat": -23.5506507,
+    "lng": -46.6333824
+  },
+  "Seoul, Korea Republic": {
+    "lat": 37.5358612,
+    "lng": 127.0117095
+  },
+  "Singapore, Singapore": {
+    "lat": 1.357107,
+    "lng": 103.8194992
+  },
+  "Wuhan, China PR": {
+    "lat": 30.5204122,
+    "lng": 114.3562864
+  },
+  "Osaka, Japan": {
+    "lat": 34.6937569,
+    "lng": 135.5014539
+  },
+  "Guangzhou, China PR": {
+    "lat": 23.0090386,
+    "lng": 113.3983985
+  },
+  "Chennai, India": {
+    "lat": 13.0836939,
+    "lng": 80.270186
+  },
+  "Riyadh, Saudi Arabia": {
+    "lat": 23.333333,
+    "lng": 45.333333
+  },
+  "Canberra, Australia": {
+    "lat": -35.2975906,
+    "lng": 149.1012676
+  },
+  "Hobart, Australia": {
+    "lat": -42.8825088,
+    "lng": 147.3281233
+  },
+  "Manila, Philippines": {
+    "lat": 14.5904492,
+    "lng": 120.9803621
+  },
+  "Mumbai, India": {
+    "lat": 19.054999,
+    "lng": 72.8692035
+  },
+  "Cluj-Napoca, Romania": {
+    "lat": 46.769379,
+    "lng": 23.5899542
+  },
+  "Abu Dhabi, United Arab Emirates": {
+    "lat": 24.4538352,
+    "lng": 54.3774014
+  },
+  "Ostrava, Czechia": {
+    "lat": 49.8349139,
+    "lng": 18.2820084
+  },
+  "Midland, United States": {
+    "lat": 31.83688,
+    "lng": -102.0103767
+  },
+  "Les Sables d'Olonne, France": {
+    "lat": 46.4990505,
+    "lng": -1.7767859
+  },
+  "Mérida, Mexico": {
+    "lat": 20.9670759,
+    "lng": -89.6237402
+  },
+  "Chengdu, China": {
+    "lat": 30.659867,
+    "lng": 104.063315
+  },
+  "Hangzhou, China": {
+    "lat": 30.2489634,
+    "lng": 120.2052342
+  },
+  "Wuhan, China": {
+    "lat": 30.5611595,
+    "lng": 114.2889707
+  },
+  "Ningbo, China": {
+    "lat": 29.8622194,
+    "lng": 121.6203873
+  },
+  "Guangzhou, China": {
+    "lat": 23.1288454,
+    "lng": 113.2590064
+  },
+  "Jiangxi, China": {
+    "lat": 28.0,
+    "lng": 116.0
+  }
+}

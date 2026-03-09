@@ -1,0 +1,149 @@
+{
+  "Australian Open": {
+    "venueName": "Melbourne Park",
+    "venueAddress": "Melbourne Park, Melbourne, Victoria, Australia",
+    "locationQuery": "Melbourne Park, Melbourne, Victoria, Australia",
+    "lat": -37.821638,
+    "lng": 144.978594
+  },
+  "BNP Paribas Open": {
+    "venueName": "Indian Wells Tennis Garden",
+    "venueAddress": "Indian Wells Tennis Garden, Indian Wells, California, United States",
+    "locationQuery": "Indian Wells Tennis Garden, Indian Wells, California, United States",
+    "lat": 33.723889,
+    "lng": -116.305833
+  },
+  "Barcelona Open Banc Sabadell": {
+    "venueName": "Real Club de Tenis Barcelona-1899",
+    "venueAddress": "Real Club de Tenis Barcelona-1899, Barcelona, Spain",
+    "locationQuery": "Real Club de Tenis Barcelona-1899, Barcelona, Spain",
+    "lat": 41.385211,
+    "lng": 2.130845
+  },
+  "China Open": {
+    "venueName": "National Tennis Center",
+    "venueAddress": "National Tennis Center, Beijing, China",
+    "locationQuery": "National Tennis Center, Beijing, China",
+    "lat": 40.001817,
+    "lng": 116.389208
+  },
+  "Cincinnati Open": {
+    "venueName": "Lindner Family Tennis Center",
+    "venueAddress": "Lindner Family Tennis Center, Mason, Ohio, United States",
+    "locationQuery": "Lindner Family Tennis Center, Mason, Ohio, United States",
+    "lat": 39.353984,
+    "lng": -84.367061
+  },
+  "HSBC Championships": {
+    "venueName": "The Queen's Club",
+    "venueAddress": "The Queen's Club, London, Great Britain",
+    "locationQuery": "The Queen's Club, London, Great Britain",
+    "lat": 51.487579,
+    "lng": -0.214091
+  },
+  "Internazionali BNL d'Italia": {
+    "venueName": "Foro Italico",
+    "venueAddress": "Foro Italico, Rome, Italy",
+    "locationQuery": "Foro Italico, Rome, Italy",
+    "lat": 41.933944,
+    "lng": 12.454889
+  },
+  "Japan Open Tennis Championships": {
+    "venueName": "Ariake Coliseum",
+    "venueAddress": "Ariake Coliseum, Tokyo, Japan",
+    "locationQuery": "Ariake Coliseum, Tokyo, Japan",
+    "lat": 35.638056,
+    "lng": 139.793889
+  },
+  "Kinoshita Group Japan Open Tennis Championships": {
+    "venueName": "Ariake Coliseum",
+    "venueAddress": "Ariake Coliseum, Tokyo, Japan",
+    "locationQuery": "Ariake Coliseum, Tokyo, Japan",
+    "lat": 35.638056,
+    "lng": 139.793889
+  },
+  "Miami Open presented by Itau": {
+    "venueName": "Hard Rock Stadium",
+    "venueAddress": "Hard Rock Stadium, Miami Gardens, Florida, United States",
+    "locationQuery": "Hard Rock Stadium, Miami Gardens, Florida, United States",
+    "lat": 25.958056,
+    "lng": -80.238889
+  },
+  "Mutua Madrid Open": {
+    "venueName": "Caja Magica",
+    "venueAddress": "Caja Magica, Madrid, Spain",
+    "locationQuery": "Caja Magica, Madrid, Spain",
+    "lat": 40.373611,
+    "lng": -3.684167
+  },
+  "National Bank Open presented by Rogers": {
+    "venueName": "Sobeys Stadium",
+    "venueAddress": "Sobeys Stadium, Toronto, Ontario, Canada",
+    "locationQuery": "Sobeys Stadium, Toronto, Ontario, Canada",
+    "lat": 43.771519,
+    "lng": -79.511681
+  },
+  "Nitto ATP Finals": {
+    "venueName": "Inalpi Arena",
+    "venueAddress": "Inalpi Arena, Turin, Italy",
+    "locationQuery": "Inalpi Arena, Turin, Italy",
+    "lat": 45.041944,
+    "lng": 7.650556
+  },
+  "Roland Garros": {
+    "venueName": "Stade Roland Garros",
+    "venueAddress": "Stade Roland Garros, Paris, France",
+    "locationQuery": "Stade Roland Garros, Paris, France",
+    "lat": 48.847,
+    "lng": 2.2498
+  },
+  "Rolex Monte-Carlo Masters": {
+    "venueName": "Monte Carlo Country Club",
+    "venueAddress": "Monte Carlo Country Club, Roquebrune-Cap-Martin, France",
+    "locationQuery": "Monte Carlo Country Club, Roquebrune-Cap-Martin, France",
+    "lat": 43.750278,
+    "lng": 7.441389
+  },
+  "Rolex Paris Masters": {
+    "venueName": "Accor Arena",
+    "venueAddress": "Accor Arena, Paris, France",
+    "locationQuery": "Accor Arena, Paris, France",
+    "lat": 48.838611,
+    "lng": 2.378611
+  },
+  "Rolex Shanghai Masters": {
+    "venueName": "Qizhong Forest Sports City Arena",
+    "venueAddress": "Qizhong Forest Sports City Arena, Shanghai, China",
+    "locationQuery": "Qizhong Forest Sports City Arena, Shanghai, China",
+    "lat": 31.060278,
+    "lng": 121.374722
+  },
+  "Swiss Indoors Basel": {
+    "venueName": "St. Jakobshalle",
+    "venueAddress": "St. Jakobshalle, Basel, Switzerland",
+    "locationQuery": "St. Jakobshalle, Basel, Switzerland",
+    "lat": 47.541389,
+    "lng": 7.620278
+  },
+  "Terra Wortmann Open": {
+    "venueName": "OWL Arena",
+    "venueAddress": "OWL Arena, Halle, Germany",
+    "locationQuery": "OWL Arena, Halle, Germany",
+    "lat": 52.0425,
+    "lng": 8.550278
+  },
+  "US Open": {
+    "venueName": "USTA Billie Jean King National Tennis Center",
+    "venueAddress": "USTA Billie Jean King National Tennis Center, Queens, New York, United States",
+    "locationQuery": "USTA Billie Jean King National Tennis Center, Queens, New York, United States",
+    "lat": 40.7498,
+    "lng": -73.8476
+  },
+  "Wimbledon": {
+    "venueName": "All England Lawn Tennis and Croquet Club",
+    "venueAddress": "All England Lawn Tennis and Croquet Club, London, Great Britain",
+    "locationQuery": "All England Lawn Tennis and Croquet Club, London, Great Britain",
+    "lat": 51.4337,
+    "lng": -0.214
+  }
+}
